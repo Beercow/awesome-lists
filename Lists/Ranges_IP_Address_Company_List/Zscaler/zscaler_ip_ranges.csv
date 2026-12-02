@@ -576,6 +576,8 @@ src_ip,metadata_reference
 220.42.16.0/23,https://config.zscaler.com/api/zscalertwo.net/cenr/json
 220.42.34.0/23,https://config.zscaler.com/api/zscalertwo.net/cenr/json
 220.42.48.0/23,https://config.zscaler.com/api/zscalertwo.net/cenr/json
+220.42.52.0/23,https://config.zscaler.com/api/zscalertwo.net/cenr/json
+220.42.54.0/23,https://config.zscaler.com/api/zscalertwo.net/cenr/json
 220.243.154.0/23,https://config.zscaler.com/api/zscalertwo.net/cenr/json
 220.243.158.0/24,https://config.zscaler.com/api/zscalertwo.net/cenr/json
 221.122.91.0/24,https://config.zscaler.com/api/zscalertwo.net/cenr/json
