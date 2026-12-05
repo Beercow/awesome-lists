@@ -699,6 +699,7 @@ dest_ip,metadata_region,metadata_service,metadata_network_border_group
 35.50.161.0/24,us-east-2,EC2,us-east-2
 35.54.40.0/22,us-west-2,EC2,us-west-2
 46.137.192.0/19,ap-southeast-1,EC2,ap-southeast-1
+51.0.248.0/24,eusc-de-east-1,EC2,eusc-de-east-1
 52.200.0.0/13,us-east-1,EC2,us-east-1
 54.222.32.0/22,cn-north-1,EC2,cn-north-1
 64.7.200.0/23,us-east-1,EC2,us-east-1
@@ -1821,6 +1822,7 @@ dest_ip,metadata_region,metadata_service,metadata_network_border_group
 51.16.0.0/15,il-central-1,EC2,il-central-1
 54.79.0.0/16,ap-southeast-2,EC2,ap-southeast-2
 54.251.0.0/16,ap-southeast-1,EC2,ap-southeast-1
+64.113.200.0/21,us-west-2,EC2,us-west-2
 3.128.0.0/15,us-east-2,EC2,us-east-2
 15.252.0.0/16,ap-south-1,EC2,ap-south-1
 16.214.44.0/22,ap-south-2,EC2,ap-south-2
