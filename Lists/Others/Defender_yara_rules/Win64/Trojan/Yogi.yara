@@ -795,6 +795,28 @@ rule Trojan_Win64_Yogi_F_2147982099_0
         severity = "Critical"
         info = "MTB: Microsoft Threat Behavior"
         signature_type = "SIGNATURE_TYPE_PEHSTR_EXT"
+        threshold = "50"
+        strings_accuracy = "Low"
+    strings:
+        $x_30_1 = {33 4a fc 33 c1 33 c7 81 c7 ?? ?? ?? ?? 89 84 24 90 02 00 00 49 83 e8 ?? 75}  //weight: 30, accuracy: Low
+        $x_20_2 = {48 8d 40 04 69 d1 ?? ?? ?? ?? 81 c2 ?? ?? ?? ?? 33 50 fc 89 94 24 90 02 00 00 49 83 e8 ?? 75}  //weight: 20, accuracy: Low
+    condition:
+        (filesize < 20MB) and
+        (all of ($x*))
+}
+
+rule Trojan_Win64_Yogi_F_2147982099_1
+{
+    meta:
+        author = "defender2yara"
+        detection_name = "Trojan:Win64/Yogi.F!MTB"
+        threat_id = "2147982099"
+        type = "Trojan"
+        platform = "Win64: Windows 64-bit platform"
+        family = "Yogi"
+        severity = "Critical"
+        info = "MTB: Microsoft Threat Behavior"
+        signature_type = "SIGNATURE_TYPE_PEHSTR_EXT"
         threshold = "15"
         strings_accuracy = "Low"
     strings:
@@ -1125,6 +1147,28 @@ rule Trojan_Win64_Yogi_J_2147983714_0
     strings:
         $x_15_1 = {41 c1 eb 08 8b fe 45 8b e3 44 88 4c 24 79 41 c1 ec 08 41 33 c7 83 e7 03 44 88 5c 24 7a 45 33 d2 44 88 64 24 7b 85 c9}  //weight: 15, accuracy: High
         $x_10_2 = {45 0f b6 0c 1a 8b d0 43 0f b6 0c 3b 4d 8d 5b 01 d3 ea 41 03 c1 42 32 54 1c 77 41 32 d1 41 88 14 1a 45 8d 52 01 48 83 ef 01}  //weight: 10, accuracy: High
+    condition:
+        (filesize < 20MB) and
+        (all of ($x*))
+}
+
+rule Trojan_Win64_Yogi_MKA_2147983820_0
+{
+    meta:
+        author = "defender2yara"
+        detection_name = "Trojan:Win64/Yogi.MKA!MTB"
+        threat_id = "2147983820"
+        type = "Trojan"
+        platform = "Win64: Windows 64-bit platform"
+        family = "Yogi"
+        severity = "Critical"
+        info = "MTB: Microsoft Threat Behavior"
+        signature_type = "SIGNATURE_TYPE_PEHSTR_EXT"
+        threshold = "35"
+        strings_accuracy = "Low"
+    strings:
+        $x_20_1 = {c6 44 3d 00 00 4c 8b bc 24 90 01 00 00 48 8d 84 24 a0 01 00 00 48 8d ac 24 c0 01 00 00 48 89 ac 24 b0 01 00 00 49 39 c7}  //weight: 20, accuracy: High
+        $x_15_2 = {48 8b 84 24 70 03 00 00 48 8d 7b 03 c6 04 18 00 48 8b ac 24 70 ?? ?? ?? 48 89 9c 24 78 03 00 00 48 39 f5}  //weight: 15, accuracy: Low
     condition:
         (filesize < 20MB) and
         (all of ($x*))
