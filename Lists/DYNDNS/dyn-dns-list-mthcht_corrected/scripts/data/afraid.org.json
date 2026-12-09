@@ -233248,5 +233248,23 @@
     "domain": "impactfagaras.ro",
     "age": "0 days ago (12/07/2026)",
     "retrievedAt": "2026-12-08T07:01:10.701Z"
+  },
+  {
+    "id": "1472821",
+    "domain": "isunas.de",
+    "age": "259 days ago (03/24/2026)",
+    "retrievedAt": "2026-12-09T05:18:24.030Z"
+  },
+  {
+    "id": "1485235",
+    "domain": "dotapp.gr",
+    "age": "4 days ago (12/04/2026)",
+    "retrievedAt": "2026-12-09T05:18:41.722Z"
+  },
+  {
+    "id": "1481827",
+    "domain": "icecube.cl",
+    "age": "87 days ago (09/12/2026)",
+    "retrievedAt": "2026-12-09T05:18:41.723Z"
   }
 ]
