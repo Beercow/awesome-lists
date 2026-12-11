@@ -5731,6 +5731,7 @@ dest_ip,metadata_region,metadata_service,metadata_network_border_group
 43.218.160.0/22,ap-southeast-3,AMAZON,ap-southeast-3
 16.27.196.0/23,ap-southeast-4,AMAZON,ap-southeast-4
 16.27.198.0/23,ap-southeast-4,AMAZON,ap-southeast-4
+16.27.202.0/23,ap-southeast-4,AMAZON,ap-southeast-4
 16.50.144.0/25,ap-southeast-4,AMAZON,ap-southeast-4
 16.50.144.128/25,ap-southeast-4,AMAZON,ap-southeast-4
 16.50.161.0/25,ap-southeast-4,AMAZON,ap-southeast-4
