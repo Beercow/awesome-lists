@@ -6496,6 +6496,28 @@ rule Trojan_Win64_Lazy_LR_2147964502_10
         info = "MTB: Microsoft Threat Behavior"
         signature_type = "SIGNATURE_TYPE_PEHSTR_EXT"
         threshold = "30"
+        strings_accuracy = "High"
+    strings:
+        $x_20_1 = {c7 85 c8 00 00 00 31 3f 28 34 41 8b cd c7 85 cc 00 00 00 3f 36 69 68 c7 85 d0 00 00 00 74 3e 36 36 44 88 ad d4 00 00 00 c7 85 d8 00 00 00 2d 33 34 32 c7 85 dc 00 00 00 2e 2e 2a 74 c7 85 e0 00 00 00 3e 36 36 00 0f 1f 44 00 00}  //weight: 20, accuracy: High
+        $x_10_2 = {48 63 c1 ff c1 80 b4 05 c8 00 00 00 5a 44 38 ac 05 c9 00 00 00 75 e9 41 8b cd}  //weight: 10, accuracy: High
+    condition:
+        (filesize < 20MB) and
+        (all of ($x*))
+}
+
+rule Trojan_Win64_Lazy_LR_2147964502_11
+{
+    meta:
+        author = "defender2yara"
+        detection_name = "Trojan:Win64/Lazy.LR!MTB"
+        threat_id = "2147964502"
+        type = "Trojan"
+        platform = "Win64: Windows 64-bit platform"
+        family = "Lazy"
+        severity = "Critical"
+        info = "MTB: Microsoft Threat Behavior"
+        signature_type = "SIGNATURE_TYPE_PEHSTR_EXT"
+        threshold = "30"
         strings_accuracy = "Low"
     strings:
         $x_20_1 = {80 74 0d b7 a4 48 ff c1 48 3b ce 7c ?? 48 8d 4d b7 ff d0 48 8b d8 48 85 c0}  //weight: 20, accuracy: Low
@@ -6505,7 +6527,7 @@ rule Trojan_Win64_Lazy_LR_2147964502_10
         (all of ($x*))
 }
 
-rule Trojan_Win64_Lazy_LR_2147964502_11
+rule Trojan_Win64_Lazy_LR_2147964502_12
 {
     meta:
         author = "defender2yara"
@@ -6527,7 +6549,7 @@ rule Trojan_Win64_Lazy_LR_2147964502_11
         (all of ($x*))
 }
 
-rule Trojan_Win64_Lazy_LR_2147964502_12
+rule Trojan_Win64_Lazy_LR_2147964502_13
 {
     meta:
         author = "defender2yara"
@@ -6553,7 +6575,7 @@ rule Trojan_Win64_Lazy_LR_2147964502_12
         (all of ($x*))
 }
 
-rule Trojan_Win64_Lazy_LR_2147964502_13
+rule Trojan_Win64_Lazy_LR_2147964502_14
 {
     meta:
         author = "defender2yara"
@@ -6570,6 +6592,31 @@ rule Trojan_Win64_Lazy_LR_2147964502_13
     strings:
         $x_20_1 = {4c 89 c0 4d 8b 88 10 01 00 00 4d 85 c9 74 ?? 44 0f b7 40 02 4c 8d 52 01 4c 89 01 4c 89 51 08 48 85 d2 ba 18 01 00 00 41 b8 78 01 00 00 4c 0f 44 c2 4c 89 49 10 ba 08 00 00 00 48 89 c1}  //weight: 20, accuracy: Low
         $x_10_2 = {53 48 81 ec 88 05 00 00 0f 29 b4 24 70 05 00 00 48 8b 01 48 89 44 24 58 48 8b 41 10 48 89 44 24 50 48 8b 41 30 48 89 44 24 68 48 89 4c 24 48 48 8b 41 20 48 89 44 24 60}  //weight: 10, accuracy: High
+    condition:
+        (filesize < 20MB) and
+        (all of ($x*))
+}
+
+rule Trojan_Win64_Lazy_LR_2147964502_15
+{
+    meta:
+        author = "defender2yara"
+        detection_name = "Trojan:Win64/Lazy.LR!MTB"
+        threat_id = "2147964502"
+        type = "Trojan"
+        platform = "Win64: Windows 64-bit platform"
+        family = "Lazy"
+        severity = "Critical"
+        info = "MTB: Microsoft Threat Behavior"
+        signature_type = "SIGNATURE_TYPE_PEHSTR_EXT"
+        threshold = "15"
+        strings_accuracy = "High"
+    strings:
+        $x_1_1 = "Failed to start driver. Error:" ascii //weight: 1
+        $x_2_2 = "Driver started successfully." ascii //weight: 2
+        $x_3_3 = "Driver failed to start. Current state:" ascii //weight: 3
+        $x_4_4 = "[OK] WM_SETTINGCHANGE" ascii //weight: 4
+        $x_5_5 = "T3ZlclN5c3RlbURydl9WOA==" ascii //weight: 5
     condition:
         (filesize < 20MB) and
         (all of ($x*))
@@ -8382,6 +8429,28 @@ rule Trojan_Win64_Lazy_B_2147978387_0
         (all of ($x*))
 }
 
+rule Trojan_Win64_Lazy_B_2147978387_1
+{
+    meta:
+        author = "defender2yara"
+        detection_name = "Trojan:Win64/Lazy.B!MTB"
+        threat_id = "2147978387"
+        type = "Trojan"
+        platform = "Win64: Windows 64-bit platform"
+        family = "Lazy"
+        severity = "Critical"
+        info = "MTB: Microsoft Threat Behavior"
+        signature_type = "SIGNATURE_TYPE_PEHSTR_EXT"
+        threshold = "30"
+        strings_accuracy = "Low"
+    strings:
+        $x_20_1 = {40 8a 3a 49 8b c0 83 e0 0f 49 ff c0 42 8a 84 28 ?? ?? ?? ?? 40 32 c7 88 02 48 ff c2 49 83 e9 01}  //weight: 20, accuracy: Low
+        $x_10_2 = {f3 42 0f 6f 84 29 e8 08 01 00 0f 57 05 ?? ?? ?? ?? f3 0f 7f 44 0c 78 48 83 c1 10 48 83 f9 20}  //weight: 10, accuracy: Low
+    condition:
+        (filesize < 20MB) and
+        (all of ($x*))
+}
+
 rule Trojan_Win64_Lazy_L_2147979327_0
 {
     meta:
@@ -8505,6 +8574,29 @@ rule Trojan_Win64_Lazy_D_2147979495_0
         (all of ($x*))
 }
 
+rule Trojan_Win64_Lazy_D_2147979495_1
+{
+    meta:
+        author = "defender2yara"
+        detection_name = "Trojan:Win64/Lazy.D!MTB"
+        threat_id = "2147979495"
+        type = "Trojan"
+        platform = "Win64: Windows 64-bit platform"
+        family = "Lazy"
+        severity = "Critical"
+        info = "MTB: Microsoft Threat Behavior"
+        signature_type = "SIGNATURE_TYPE_PEHSTR_EXT"
+        threshold = "60"
+        strings_accuracy = "High"
+    strings:
+        $x_30_1 = "no wallet files found" ascii //weight: 30
+        $x_20_2 = "payload .efi not found:" ascii //weight: 20
+        $x_10_3 = "hex payload must be whole bytes" ascii //weight: 10
+    condition:
+        (filesize < 20MB) and
+        (all of ($x*))
+}
+
 rule Trojan_Win64_Lazy_E_2147980179_0
 {
     meta:
@@ -8527,7 +8619,57 @@ rule Trojan_Win64_Lazy_E_2147980179_0
         (all of ($x*))
 }
 
+rule Trojan_Win64_Lazy_E_2147980179_1
+{
+    meta:
+        author = "defender2yara"
+        detection_name = "Trojan:Win64/Lazy.E!MTB"
+        threat_id = "2147980179"
+        type = "Trojan"
+        platform = "Win64: Windows 64-bit platform"
+        family = "Lazy"
+        severity = "Critical"
+        info = "MTB: Microsoft Threat Behavior"
+        signature_type = "SIGNATURE_TYPE_PEHSTR_EXT"
+        threshold = "60"
+        strings_accuracy = "High"
+    strings:
+        $x_40_1 = "psrc/browsers/chromium.rs" ascii //weight: 40
+        $x_30_2 = "vmissing key datasrc/browsers/nss.rs" ascii //weight: 30
+        $x_20_3 = "xVRunCreateRemoteThreadsrc/abe/inject.rs" ascii //weight: 20
+        $x_10_4 = "Windows UpdatePT0Ssrc/install.rs" ascii //weight: 10
+    condition:
+        (filesize < 20MB) and
+        (
+            ((1 of ($x_30_*) and 1 of ($x_20_*) and 1 of ($x_10_*))) or
+            ((1 of ($x_40_*) and 1 of ($x_20_*))) or
+            ((1 of ($x_40_*) and 1 of ($x_30_*))) or
+            (all of ($x*))
+        )
+}
+
 rule Trojan_Win64_Lazy_PL_2147980357_0
+{
+    meta:
+        author = "defender2yara"
+        detection_name = "Trojan:Win64/Lazy.PL!MTB"
+        threat_id = "2147980357"
+        type = "Trojan"
+        platform = "Win64: Windows 64-bit platform"
+        family = "Lazy"
+        severity = "Critical"
+        info = "MTB: Microsoft Threat Behavior"
+        signature_type = "SIGNATURE_TYPE_PEHSTR_EXT"
+        threshold = "5"
+        strings_accuracy = "Low"
+    strings:
+        $x_5_1 = {48 83 e1 07 75 [0-31] 48 c1 ef ?? 49 33 f8 49 0f af ?? ?? ?? ?? 49 c1 ?? 16 4c 33 ?? c1 e1 03 [0-6] 48 d3 ef 42 30 3c 0e 49 ff c1 4d ?? ?? 75}  //weight: 5, accuracy: Low
+    condition:
+        (filesize < 20MB) and
+        (all of ($x*))
+}
+
+rule Trojan_Win64_Lazy_PL_2147980357_1
 {
     meta:
         author = "defender2yara"
@@ -8668,6 +8810,31 @@ rule Trojan_Win64_Lazy_AAA_2147984416_0
         $x_1_3 = "http://91.92.243.204:8093" ascii //weight: 1
         $x_1_4 = "Microsoft\\Terminal Server Client\\state.bin" ascii //weight: 1
         $x_1_5 = "LOLD_COM_CLSID_PLACEHOLDER" ascii //weight: 1
+    condition:
+        (filesize < 20MB) and
+        (all of ($x*))
+}
+
+rule Trojan_Win64_Lazy_F_2147984457_0
+{
+    meta:
+        author = "defender2yara"
+        detection_name = "Trojan:Win64/Lazy.F!MTB"
+        threat_id = "2147984457"
+        type = "Trojan"
+        platform = "Win64: Windows 64-bit platform"
+        family = "Lazy"
+        severity = "Critical"
+        info = "MTB: Microsoft Threat Behavior"
+        signature_type = "SIGNATURE_TYPE_PEHSTR_EXT"
+        threshold = "150"
+        strings_accuracy = "High"
+    strings:
+        $x_50_1 = "Log path        : next to stealer.exe (nyx_debug.log)" ascii //weight: 50
+        $x_40_2 = "[*] running decryptors..." ascii //weight: 40
+        $x_30_3 = "[*] decryptors done, added:" ascii //weight: 30
+        $x_20_4 = "[decrypt] steam.txt written" ascii //weight: 20
+        $x_10_5 = "[decrypt] passwords_chrome.json written" ascii //weight: 10
     condition:
         (filesize < 20MB) and
         (all of ($x*))
