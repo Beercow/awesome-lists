@@ -1,652 +1,29 @@
 [
   {
-    "country": "Singapore",
-    "ip": "212.58.132.5",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
     "country": "Russian Federation",
-    "ip": "31.41.227.175",
+    "ip": "213.110.227.154",
     "port": "2080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
-    "country": "China",
-    "ip": "221.176.85.228",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
     "country": "United States of America",
-    "ip": "107.181.161.81",
-    "port": "4145",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "83.174.229.42",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "95.188.76.160",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "India",
-    "ip": "65.20.79.228",
-    "port": "40002",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Germany",
-    "ip": "176.9.107.170",
-    "port": "1083",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "France",
-    "ip": "45.140.165.142",
-    "port": "40001",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Nepal",
-    "ip": "110.34.3.158",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Romania",
-    "ip": "85.122.120.119",
-    "port": "30016",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Switzerland",
-    "ip": "45.91.92.184",
-    "port": "9050",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Philippines",
-    "ip": "150.228.188.60",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "80.82.54.243",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Germany",
-    "ip": "91.98.161.17",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Brazil",
-    "ip": "191.243.65.175",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Indonesia",
-    "ip": "103.31.235.210",
-    "port": "69",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Ukraine",
-    "ip": "91.225.170.25",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "37.110.1.165",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Viet Nam",
-    "ip": "1.55.102.13",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Latvia",
-    "ip": "212.3.206.215",
-    "port": "10800",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "174.138.162.37",
-    "port": "33669",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Niger",
-    "ip": "129.222.104.48",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Qatar",
-    "ip": "37.210.124.7",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Germany",
-    "ip": "84.119.91.162",
-    "port": "9998",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Viet Nam",
-    "ip": "27.66.24.156",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Pakistan",
-    "ip": "110.93.195.217",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Nepal",
-    "ip": "124.41.225.6",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "193.107.238.120",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "5.253.228.221",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Finland",
-    "ip": "66.151.34.192",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Germany",
-    "ip": "89.35.130.48",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "85.142.124.27",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Canada",
-    "ip": "158.69.213.1",
-    "port": "9050",
+    "ip": "184.178.172.13",
+    "port": "15311",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
     "country": "Syrian Arab Republic",
-    "ip": "89.43.133.169",
+    "ip": "178.253.99.68",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
-    "country": "United Kingdom of Great Britain and Northern Ireland",
-    "ip": "66.163.117.165",
-    "port": "40000",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Netherlands",
-    "ip": "163.5.85.149",
+    "country": "Syrian Arab Republic",
+    "ip": "178.253.99.88",
     "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Lithuania",
-    "ip": "78.63.115.20",
-    "port": "8899",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Korea, Republic of",
-    "ip": "134.185.108.49",
-    "port": "20002",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "38.255.17.19",
-    "port": "40001",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Botswana",
-    "ip": "129.205.197.74",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Singapore",
-    "ip": "43.159.56.43",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "95.84.160.232",
-    "port": "8443",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Viet Nam",
-    "ip": "42.112.242.111",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "192.111.130.2",
-    "port": "4145",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "45.8.88.236",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Brazil",
-    "ip": "177.26.117.41",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "176.100.121.173",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "192.111.129.145",
-    "port": "16894",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "84.253.122.42",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "67.201.39.14",
-    "port": "4145",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Hong Kong",
-    "ip": "47.82.70.53",
-    "port": "1011",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Singapore",
-    "ip": "43.134.53.69",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "45.76.13.121",
-    "port": "49995",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "93.100.51.94",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "72.222.226.217",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "184.181.178.33",
-    "port": "4145",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Poland",
-    "ip": "109.95.175.64",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Hong Kong",
-    "ip": "47.82.83.43",
-    "port": "1011",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Chile",
-    "ip": "200.114.67.57",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United Kingdom of Great Britain and Northern Ireland",
-    "ip": "37.153.77.204",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "81.31.247.187",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Moldova, Republic of",
-    "ip": "5.181.158.54",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "178.218.119.29",
-    "port": "10808",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Mexico",
-    "ip": "189.136.13.118",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "46.149.68.206",
-    "port": "9050",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Netherlands",
-    "ip": "103.137.193.55",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Germany",
-    "ip": "31.76.225.35",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Niger",
-    "ip": "129.222.104.120",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "92.43.166.54",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Kenya",
-    "ip": "197.211.1.66",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Hong Kong",
-    "ip": "47.82.64.119",
-    "port": "1011",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Netherlands",
-    "ip": "5.129.231.232",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Indonesia",
-    "ip": "223.25.109.163",
-    "port": "8199",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Philippines",
-    "ip": "103.125.148.219",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Kenya",
-    "ip": "41.72.199.207",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Germany",
-    "ip": "159.195.62.125",
-    "port": "9050",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Nepal",
-    "ip": "124.41.224.36",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Ukraine",
-    "ip": "5.58.230.141",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "France",
-    "ip": "137.74.12.203",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "95.31.52.151",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Germany",
-    "ip": "151.241.14.38",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "62.220.49.233",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "107.174.30.92",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "194.186.5.21",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Türkiye",
-    "ip": "188.132.228.74",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Colombia",
-    "ip": "177.253.186.46",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "71.44.207.66",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "172.98.20.229",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Hong Kong",
-    "ip": "47.76.170.223",
-    "port": "1011",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "India",
-    "ip": "103.124.172.134",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Türkiye",
-    "ip": "46.245.163.209",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Kazakhstan",
-    "ip": "85.198.91.145",
-    "port": "1081",
     "type": "socks5",
     "anonymity": "elite"
   },
@@ -658,29 +35,57 @@
     "anonymity": "elite"
   },
   {
-    "country": "Viet Nam",
-    "ip": "1.52.221.82",
+    "country": "Canada",
+    "ip": "37.122.149.63",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
     "country": "Ukraine",
-    "ip": "194.44.116.31",
-    "port": "8090",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Türkiye",
-    "ip": "85.153.171.121",
+    "ip": "37.53.66.116",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
-    "country": "Netherlands",
-    "ip": "5.255.123.162",
+    "country": "Ukraine",
+    "ip": "62.80.166.93",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Ukraine",
+    "ip": "213.231.6.18",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Hong Kong",
+    "ip": "103.214.143.80",
+    "port": "1083",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Japan",
+    "ip": "38.54.50.148",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Syrian Arab Republic",
+    "ip": "178.253.99.15",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Ukraine",
+    "ip": "94.244.53.149",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
@@ -693,450 +98,212 @@
     "anonymity": "elite"
   },
   {
-    "country": "Japan",
-    "ip": "168.110.58.62",
-    "port": "4153",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
     "country": "Netherlands",
-    "ip": "163.5.85.65",
+    "ip": "5.175.174.46",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
-    "country": "France",
-    "ip": "88.218.76.36",
-    "port": "1080",
+    "country": "Hong Kong",
+    "ip": "47.82.84.127",
+    "port": "1011",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
     "country": "Italy",
-    "ip": "5.133.99.199",
+    "ip": "79.98.46.212",
     "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "France",
-    "ip": "217.154.13.220",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Netherlands",
-    "ip": "213.165.40.7",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Ukraine",
-    "ip": "188.191.238.199",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Romania",
-    "ip": "5.180.33.158",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Germany",
-    "ip": "82.115.20.176",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "157.230.62.174",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "India",
-    "ip": "103.205.113.236",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Mexico",
-    "ip": "148.230.166.45",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "68.71.251.134",
-    "port": "4145",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Bangladesh",
-    "ip": "101.2.166.73",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Pakistan",
-    "ip": "115.186.150.118",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Indonesia",
-    "ip": "103.236.190.197",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Canada",
-    "ip": "159.203.61.169",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "172.96.8.117",
-    "port": "1081",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Finland",
-    "ip": "2.26.97.76",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Viet Nam",
-    "ip": "1.55.58.187",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Netherlands",
-    "ip": "147.45.225.141",
-    "port": "10808",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "192.111.135.17",
-    "port": "18302",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Switzerland",
-    "ip": "141.11.31.20",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "192.210.197.13",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "90.156.203.102",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "192.236.131.143",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "80.87.102.161",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "China",
-    "ip": "222.71.205.37",
-    "port": "1083",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
     "country": "Türkiye",
-    "ip": "79.98.34.73",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "104.238.100.115",
-    "port": "45314",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "162.243.102.207",
-    "port": "9764",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "France",
-    "ip": "217.145.72.77",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Ukraine",
-    "ip": "212.115.235.223",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "95.107.65.138",
-    "port": "9050",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Netherlands",
-    "ip": "193.178.226.93",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Russian Federation",
-    "ip": "193.233.102.46",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Korea, Republic of",
-    "ip": "43.128.140.213",
+    "ip": "79.98.32.62",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
     "country": "Kazakhstan",
-    "ip": "89.40.233.13",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Japan",
-    "ip": "43.167.209.118",
-    "port": "2290",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Singapore",
-    "ip": "51.79.157.205",
-    "port": "5080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Netherlands",
-    "ip": "145.220.227.38",
-    "port": "8080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "107.150.41.226",
-    "port": "18080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Hong Kong",
-    "ip": "202.53.139.248",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Netherlands",
-    "ip": "64.188.63.78",
+    "ip": "46.235.83.76",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
     "country": "United States of America",
-    "ip": "92.118.126.84",
+    "ip": "43.166.153.83",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
-    "country": "Hong Kong",
-    "ip": "47.82.90.233",
-    "port": "1011",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Netherlands",
-    "ip": "141.11.187.9",
-    "port": "10800",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United Kingdom of Great Britain and Northern Ireland",
-    "ip": "93.170.123.53",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Romania",
-    "ip": "45.13.38.213",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Singapore",
-    "ip": "130.94.43.234",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Indonesia",
-    "ip": "165.101.43.171",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Türkiye",
-    "ip": "95.3.66.230",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Mexico",
-    "ip": "187.251.248.13",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "China",
-    "ip": "183.60.148.6",
-    "port": "20000",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Canada",
-    "ip": "216.144.231.108",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Canada",
-    "ip": "37.122.149.61",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Singapore",
-    "ip": "47.245.99.1",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Indonesia",
-    "ip": "103.126.174.223",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Netherlands",
-    "ip": "91.201.203.147",
-    "port": "1080",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "United States of America",
-    "ip": "192.252.209.158",
-    "port": "4145",
-    "type": "socks5",
-    "anonymity": "elite"
-  },
-  {
-    "country": "Syrian Arab Republic",
-    "ip": "178.253.99.32",
+    "country": "Poland",
+    "ip": "185.62.1.41",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
     "country": "Russian Federation",
-    "ip": "82.149.217.54",
+    "ip": "95.64.183.46",
     "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
-    "country": "Finland",
-    "ip": "65.21.212.113",
-    "port": "9050",
+    "country": "United Kingdom of Great Britain and Northern Ireland",
+    "ip": "94.156.250.185",
+    "port": "1080",
     "type": "socks5",
     "anonymity": "elite"
   },
   {
-    "country": "France",
-    "ip": "213.136.92.91",
+    "country": "Syrian Arab Republic",
+    "ip": "178.253.99.232",
     "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Ukraine",
+    "ip": "37.46.230.55",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Korea, Republic of",
+    "ip": "183.106.215.208",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Syrian Arab Republic",
+    "ip": "178.253.103.252",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Romania",
+    "ip": "5.180.33.157",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "United States of America",
+    "ip": "174.138.161.188",
+    "port": "52335",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "United States of America",
+    "ip": "166.1.232.153",
+    "port": "10808",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "United States of America",
+    "ip": "204.44.103.22",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Germany",
+    "ip": "212.113.99.167",
+    "port": "10800",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Singapore",
+    "ip": "47.236.184.206",
+    "port": "1011",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Kazakhstan",
+    "ip": "5.180.40.55",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Qatar",
+    "ip": "37.210.124.7",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Hong Kong",
+    "ip": "103.231.172.117",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Russian Federation",
+    "ip": "83.222.18.131",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Canada",
+    "ip": "51.222.13.193",
+    "port": "10084",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "United States of America",
+    "ip": "8.40.19.147",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Viet Nam",
+    "ip": "42.116.193.98",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Syrian Arab Republic",
+    "ip": "193.33.157.114",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Russian Federation",
+    "ip": "194.190.80.85",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Guatemala",
+    "ip": "186.33.61.21",
+    "port": "1080",
+    "type": "socks5",
+    "anonymity": "elite"
+  },
+  {
+    "country": "Hong Kong",
+    "ip": "47.82.113.251",
+    "port": "1011",
     "type": "socks5",
     "anonymity": "elite"
   }
